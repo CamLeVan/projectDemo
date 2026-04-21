@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "627699020631",
+    "project_id": "ecoshop-prm393",
+    "storage_bucket": "ecoshop-prm393.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:627699020631:android:02ac741f9d2f7b8320c412",
+        "android_client_info": {
+          "package_name": "com.example.demo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBe3U9sIfEo6b5mi5Rxonnexw0R748x-RE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
